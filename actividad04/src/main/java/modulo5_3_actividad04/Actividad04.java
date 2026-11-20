@@ -7,7 +7,7 @@ public class Actividad04 {
             case 1:
                 System.out.println("Uno");
                 break;
-            case default:
+            default:
                 System.out.println("Opción desconocida");
         }
     }
