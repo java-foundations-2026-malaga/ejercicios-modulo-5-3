@@ -6,6 +6,20 @@ public class Actividad09 {
         int aCount = 0;
         int bCount = 0;
         int cCount = 0;
-        // TODO: incrementa y muestra los contadores.
+        switch (option) {
+    case 'A':
+        aCount++;
+        break;
+    case 'B':
+        bCount++;
+        break;
+    case 'C':
+        cCount++;
+        break;
+}
+
+System.out.println("aCount: " + aCount);
+System.out.println("bCount: " + bCount);
+System.out.println("cCount: " + cCount);
     }
 }
