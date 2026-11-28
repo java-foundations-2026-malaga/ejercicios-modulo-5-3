@@ -10,6 +10,7 @@ public class Actividad03 {
                 System.out.println("Tuesday");
             case 3:
                 System.out.println("Wednesday");
+                break;
         }
     }
 }
