@@ -5,6 +5,30 @@ public class Actividad11 {
         double first = 10;
         double second = 5;
         char operation = '+';
-        // TODO: realiza la operación.
+      double resultado;
+
+switch (operation) {
+    case '+':
+        resultado = first + second;
+        break;
+
+    case '-':
+        resultado = first - second;
+        break;
+
+    case '*':
+        resultado = first * second;
+        break;
+
+    case '/':
+        resultado = first / second;
+        break;
+
+    default:
+        System.out.println("Operación no válida");
+        return;
+}
+
+System.out.println("Resultado: " + resultado);
     }
 }
